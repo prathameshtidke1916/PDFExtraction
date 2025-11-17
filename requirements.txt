@@ -1,0 +1,22 @@
+# Core scientific libraries
+numpy
+pandas
+scipy
+
+# Image processing
+opencv-python
+Pillow
+matplotlib
+
+# PDF processing
+PyMuPDF               # alias (kept for compatibility)
+pdfplumber
+pdf2image
+
+# OCR (requires Tesseract installed separately)
+pytesseract
+
+# Utilities
+tqdm
+requests
+python-dotenv

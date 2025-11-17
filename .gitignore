@@ -1,0 +1,25 @@
+# Ignore virtual environment
+myenv/
+venv/
+.env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore VS Code configs
+.vscode/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore input/output files
+data/*
+result/*
+
+# But allow empty folders to stay in Git
+!data/.gitkeep
+!result/.gitkeep
